@@ -2,7 +2,7 @@
 
 Przykładowa strona społeczności streamerów: nowoczesny front, katalog członków, live streamy z Twitcha, logowanie członków i panel administracyjny w jednej aplikacji.
 
-Projekt powstał jako demo / sample marki WaCraft: pokazuje, jak może wyglądać witryna grupy streamerskiej — od pierwszego wrażenia na stronie głównej po moderację nowych członków i zarządzanie treścią z poziomu admina.
+Projekt powstał jako demo / sample marki WaCraft: pokazuje, jak może wyglądać witryna grupy streamerskiej od pierwszego wrażenia na stronie głównej po moderację nowych członków i zarządzanie treścią z poziomu admina.
 
 ## O projekcie
 
